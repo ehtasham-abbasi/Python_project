@@ -1,0 +1,7 @@
+ProductID      Brand          Price          Stock          Modle          Varient        Color          
+677            Samsung        120000         20             S10            6gb128gb       Black          
+678            Apple          200000         10             IphoneXsmax    6gb128gb       golden         
+679            Oppo           40000          15             a15            4gb64gb        Blue           
+680            Realme         50000          20             Realme6pro     6gb128gb       Green          
+681            Samsung        50000          20             A50s           4gb64gb        Black          
+682            I phone        180000         8              12 pro max     256 GB         Golden         
